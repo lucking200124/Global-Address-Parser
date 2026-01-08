@@ -1,0 +1,7 @@
+{
+  "name": "Global Address Parser",
+  "description": "Intelligently parse unstructured address text or images into structured data (Name, Phone, Street, State, etc.) using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
